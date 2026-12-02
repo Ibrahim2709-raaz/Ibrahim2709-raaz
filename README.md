@@ -6,7 +6,7 @@ Computer Science student building backend systems, applied AI, research software
 
 ## Featured projects
 
-### [SCENAR](https://github.com/Ibrahim2709-raaz/scenar) — Hackathon Winner · Technical Lead
+### [SCENAR](https://github.com/Ibrahim2709-raaz/scenar) — Best Use of AI Winner, AppFusion Hackathon · Technical Lead
 
 A team-built Android emergency-reporting application that turns spoken or typed incident descriptions into structured, user-verified reports for a simulated responder workflow.
 
