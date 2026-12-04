@@ -68,6 +68,7 @@ A full-stack platform for a real clothing resale business. Requirements engineer
 
 ## Open-source contributions
 
+- [Trazo](https://github.com/heidenber/trazo) — added explicit TypeScript declaration entry points for reliable package consumption, verified with the full test suite, package inspection, and a real TypeScript consumer. Shipping in Trazo 0.2.1. [Merged PR #75](https://github.com/heidenber/trazo/pull/75)
 - [Flisk](https://github.com/flisk-sh/flisk) — added automated Vitest coverage for the Vanilla TypeScript + Vite frontend provider. [Merged PR #3472](https://github.com/flisk-sh/flisk/pull/3472)
 - First-time Flisk contributor · 8 kyu on Test Atoll
 
