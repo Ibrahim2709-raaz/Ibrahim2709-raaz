@@ -61,6 +61,7 @@ A full-stack platform for a real clothing resale business. Requirements engineer
 
 ## More work
 
+- [Academic Appeal Reporting System](https://github.com/Ibrahim2709-raaz/academic-appeal-reporting-system) — .NET 10 WinForms workflow with role-based review stages, JSON persistence, attachments, and Python-assisted search
 - [KVA Project](https://github.com/Ibrahim2709-raaz/KVA-Project) — responsive multi-page website for Kamloops Volleyball Association
 - [Portfolio Website](https://github.com/Ibrahim2709-raaz/portfolio-website) — responsive site presenting my projects and software-development journey
 - [MD3Methodology](https://github.com/mrtonguelicker/MD3Methodology) — Android/Java usability experiment on touch-target size, completion time, and misclicks
@@ -76,9 +77,9 @@ A full-stack platform for a real clothing resale business. Requirements engineer
 
 ## Technical toolkit
 
-- **Languages:** Python, TypeScript, Java, JavaScript, HTML, CSS
+- **Languages:** Python, TypeScript, Java, C#, JavaScript, HTML, CSS
 - **Frontend and geospatial:** React, Vite, ArcGIS Maps SDK, Three.js, React Three Fiber, MapLibre GL
-- **Mobile:** Android, Material 3, Bluetooth Low Energy
+- **Mobile and desktop:** Android, Material 3, Bluetooth Low Energy, .NET 10, Windows Forms
 - **Backend and data:** FastAPI, Pydantic, PostgreSQL, Redis, SQLAlchemy
 - **AI and research:** PyTorch, NetworkX, OpenCV, Hugging Face, NumPy, pandas, SciPy
 - **Engineering:** Git, GitHub Actions, Docker, pytest, Android Studio, requirements engineering, technical documentation
