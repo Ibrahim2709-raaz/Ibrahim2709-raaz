@@ -2,7 +2,7 @@
 
 Computer Science student building backend systems, applied AI, research software, and interactive full-stack applications. I enjoy turning ambiguous problems into documented, testable software, and I’m currently looking for software engineering internship opportunities.
 
-[LinkedIn](https://www.linkedin.com/in/ibrahim-salman2700/) · [Portfolio](https://ibrahim2709-raaz.github.io/portfolio-website/) · [GitHub](https://github.com/Ibrahim2709-raaz)
+[LinkedIn](https://www.linkedin.com/in/ibrahim-salman2700/) · [Portfolio](https://ibrahimsalman.me) · [GitHub](https://github.com/Ibrahim2709-raaz)
 
 ## Featured projects
 
@@ -94,5 +94,5 @@ A full-stack platform for a real clothing resale business. Requirements engineer
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/ibrahim-salman2700/)
-- [Portfolio](https://ibrahim2709-raaz.github.io/portfolio-website/)
+- [Portfolio](https://ibrahimsalman.me)
 - [GitHub](https://github.com/Ibrahim2709-raaz)
