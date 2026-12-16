@@ -33,7 +33,7 @@ A team-built, four-view Mars exploration and rover-mission planning application 
 
 ### [GNN–RL Disaster-Aware Healthcare WSN Routing](https://github.com/Ibrahim2709-raaz/gnn-rl-disaster-routing)
 
-Reproducibility code and experiment outputs for a submitted research manuscript on resilient routing in simulated healthcare wireless sensor networks.
+Reproducibility code and experiment outputs for a research paper on resilient routing in simulated healthcare wireless sensor networks, accepted for publication by Inspire Academic Press Canada.
 
 - Compared shortest-path, energy-aware, LSTM, reinforcement-learning, and GNN–RL routing approaches
 - Preserved experiment scripts, fixed-seed comparisons, tests, and reference CSV results
