@@ -81,7 +81,7 @@ A full-stack platform for a real clothing resale business. Requirements engineer
 - **Frontend and geospatial:** React, Vite, ArcGIS Maps SDK, Three.js, React Three Fiber, MapLibre GL
 - **Mobile and desktop:** Android, Material 3, Bluetooth Low Energy, .NET 10, Windows Forms
 - **Backend and data:** FastAPI, Pydantic, PostgreSQL, Redis, SQLAlchemy
-- **AI and research:** PyTorch, NetworkX, OpenCV, Hugging Face, NumPy, pandas, SciPy
+- **AI and research:** PyTorch, NetworkX, NumPy, pandas, SciPy
 - **Engineering:** Git, GitHub Actions, Docker, pytest, Android Studio, requirements engineering, technical documentation
 
 ## How I work
